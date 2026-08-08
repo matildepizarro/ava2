@@ -1,0 +1,53 @@
+/* MODO CLARO - Tema Rosado */
+
+$themes: (
+    default: (
+        // Fondo
+        body-bg-color: #fff0f5,
+        details-bg-color: #ffe0eb,
+        warning-bg-color: #fff3cd,
+        tip-bg-color: #ffd9e8,
+        note-bg-color: #ffe6f0,
+        button-bg-color: #ffe4ee,
+        active-bg-color: #ffc9dd,
+
+        // Texto
+        body-text-color: #6b2c47,
+        body-link-color: #d6336c,
+        body-hover-color: #a61e4d,
+        warning-text-color: #856404,
+        tip-text-color: #8a1a4c,
+        note-text-color: #99366b,
+
+        // Bordes
+        body-border-color: #f3a6c5,
+        warning-border-color: #856404,
+        tip-border-color: #d6336c,
+        note-border-color: #e685a8,
+    ),
+
+    dark: (
+        // Fondo
+        body-bg-color: #2b1420,
+        details-bg-color: #3a1a2c,
+        warning-bg-color: #38281e,
+        tip-bg-color: #401f34,
+        note-bg-color: #3a1d30,
+        button-bg-color: #442136,
+        active-bg-color: #4d2740,
+
+        // Texto
+        body-text-color: #ffe0eb,
+        body-link-color: #ff8fb3,
+        body-hover-color: #ffb3cb,
+        warning-text-color: #e2e2e2,
+        tip-text-color: #ffc2d9,
+        note-text-color: #ffc2d9,
+
+        // Bordes
+        body-border-color: #6b2c47,//#adadad
+        warning-border-color: #d87620,
+        tip-border-color: #ff8fb3,
+        note-border-color: #e685a8,
+    )
+)

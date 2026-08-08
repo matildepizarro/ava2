@@ -1,0 +1,52 @@
+%alert {
+    display: inline-block;
+    border: solid 1px;
+    border-radius: 0.2em;
+    padding: 1em;
+    padding-top: .5em;
+    margin: .75em 0;
+
+    &::before {
+        display: block;
+        font-weight: bolder;
+        margin: .5em 0;
+        font-size: .9em;
+    }
+}
+
+@mixin alert-colors($type) {
+    background-color: var(--#{$type}-bg-color);
+    color: var(--#{$type}-text-color);
+    border-color: var(--#{$type}-border-color);
+
+    &::before {
+        color: var(--#{$type}-border-color);
+    }
+}
+
+.alert-warning {
+    @extend %alert;
+    @include alert-colors(warning);
+
+    &::before {
+        content: "⚠ WARNING"
+    }
+}
+
+.alert-tip {
+    @extend %alert;
+    @include alert-colors(tip);
+
+    &::before {
+        content: "✔ TIP";
+    }
+}
+
+.alert-note {
+    @extend %alert;
+    @include alert-colors(note);
+
+    &::before {
+        content: "ⓘ NOTE";
+    }
+}

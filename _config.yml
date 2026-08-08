@@ -1,0 +1,9 @@
+# Site's title
+title: Selene Archive
+
+# Disable automatic theming
+theme: null
+
+collections:
+  topics:
+    output: false
